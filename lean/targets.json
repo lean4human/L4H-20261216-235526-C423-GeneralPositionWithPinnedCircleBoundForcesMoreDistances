@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-235526-C423-GeneralPositionWithPinnedCircleBoundForcesMoreDistances",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "5f083b9e13f807595df823b21968ddd653f444e4760ffeb8084b3326b82dd806",
+      "source": {
+        "revision": "547764a3797b6f7c8823172f4df520a8f0901f21",
+        "path": "README.md",
+        "sha256": "bfc7d08b36128558d38d823b3d31751d81f6a7eb372adc80694f5f532e1a708a",
+        "authors": [
+          "Max Guillabert",
+          "C. Camelo"
+        ],
+        "locator": "Revision r5, page 2, Theorem 1, with the pinned-circle and general-position hypotheses defined in Section 1 on pages 1 and 2.",
+        "prior_credit": "Max Guillabert and C. Camelo give the written result. Max Guillabert is credited for its Lean formalization in Palomar. The Formal Conjectures authors record the strengthened statement."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $D(X)=\\bigl|\\{\\lVert x-y\\rVert_2:x,y\\in X,\\ x\\ne y\\}\\bigr|$ be the total number of distinct Euclidean distances determined by pairs of different points of $X$. There exist a real constant $c>0$ and a nonnegative integer $N$ such that for every integer $n\\ge N$ and every $n$-point set $X$ satisfying the assumptions, $D(X)\\ge (1+c)\\frac{n}{2}$.",
+          "title": "The distinct-distance lower bound in the general-position variant of Erdős Problem 655",
+          "value": "The formal statement captures exactly how the pinned-circle, noncollinearity and nonconcyclicity conditions together give a uniform improvement over half the number of points."
+        },
+        "zh": {
+          "statement": "记 $D(X)=\\bigl|\\{\\lVert x-y\\rVert_2:x,y\\in X,\\ x\\ne y\\}\\bigr|$ 为 $X$ 中所有不同点对确定的不同欧氏距离的总数。存在实常数 $c>0$ 和非负整数 $N$，使得对每个整数 $n\\ge N$ 以及每个满足假设的 $n$ 点集 $X$，都有 $D(X)\\ge (1+c)\\frac{n}{2}$。",
+          "title": "埃尔德什第 655 题一般位置版本的不同距离数下界",
+          "value": "形式化明确记录圆心条件、不三点共线和不四点共圆如何共同保证不同距离的总数比点数的一半多出固定比例。"
+        }
+      }
+    }
+  }
 }
